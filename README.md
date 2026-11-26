@@ -7,7 +7,7 @@
 [![Release notes](https://img.shields.io/badge/Release-Notes-informational?style=flat-square)](https://github.com/f17mkx/everyday-themes/releases/latest)
 [![License: MIT](https://img.shields.io/github/license/f17mkx/everyday-themes?style=flat-square)](LICENSE)
 [![HA min](https://img.shields.io/badge/Home%20Assistant-2024.6.0+-41BDF5?style=flat-square&logo=home-assistant&logoColor=white)](https://www.home-assistant.io/)
-[![HACS Pending](https://img.shields.io/badge/HACS-Pending%20Default-orange?style=flat-square&logo=home-assistant&logoColor=white)](https://github.com/hacs/default/pulls?q=is%3Apr+f17mkx%2Feveryday-themes)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5?style=flat-square&logo=home-assistant&logoColor=white)](https://my.home-assistant.io/redirect/hacs_repository/?owner=f17mkx&repository=everyday-themes&category=theme)
 [![GitHub Sponsors](https://img.shields.io/github/sponsors/f17mkx?style=flat-square&logo=github&color=ea4aaa&label=Sponsor)](https://github.com/sponsors/f17mkx)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me-a%20Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/f17mkx)
 
@@ -30,17 +30,17 @@
 
 ## Installation
 
-> Status: pending HACS-Default review (queue: several months, [PR tracker](https://github.com/hacs/default/pulls?q=is%3Apr+f17mkx%2Feveryday-themes)). Until then, add as **custom repository**.
+Everyday is listed in the **HACS Default** store. No custom repository needed.
 
-### Option A: HACS Custom Repository (recommended)
+[![Open your Home Assistant instance and open the Everyday Themes repository inside HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=f17mkx&repository=everyday-themes&category=theme)
 
-1. HACS → ⋮ → Custom repositories
-2. URL: `https://github.com/f17mkx/everyday-themes`
-3. Category: `Theme`
-4. Add → install **Everyday**
-5. Restart Home Assistant (themes file needs picking up on boot)
-6. Profile → Theme → pick `everyday`
-7. For frosted-glass dropdowns + popovers (companion JS module):
+### Option A: HACS (recommended)
+
+1. Click the button above, or open HACS and search for **Everyday**
+2. Click **Download**
+3. Restart Home Assistant (themes file needs picking up on boot)
+4. Profile → Theme → pick `everyday`
+5. For frosted-glass dropdowns + popovers (companion JS module):
    - Copy `themes/everyday-portal-styles.js` to your HA config's `/config/www/` directory
    - In `configuration.yaml`:
      ```yaml

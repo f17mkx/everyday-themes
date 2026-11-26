@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-26 - HACS Default listing live
+
+- 📚 **README**: Everyday is now in the HACS Default store. Replaced the orange "HACS Pending" badge with a "HACS Default" badge, added a My Home Assistant "open in HACS" button, and dropped the custom-repository steps from Option A (search in HACS, Download, restart, pick theme).
+
 ## 2026-05-13 — v1.0.1 HACS submission prep
 
 - 📚 **README top-section**: aligned with everyday-light-card pattern — added release-tag badge + release-notes link, HACS Pending badge, GitHub Sponsors + Buy Me a Coffee buttons, HA-min badge with logo
